@@ -1,0 +1,30 @@
+Retrieval Augmented Generation Architecture
+
+RAG combines information retrieval with
+Large Language Models.
+
+A typical RAG architecture consists of:
+
+1. Document ingestion
+2. Document loading
+3. Text cleaning
+4. Text chunking
+5. Embedding generation
+6. Vector database storage
+7. Similarity search
+8. Context retrieval
+9. LLM answer generation
+
+Chunking divides large documents into smaller
+meaningful pieces.
+
+Embeddings convert text into numerical vectors.
+
+FAISS is a vector similarity search library.
+
+Poor retrieval quality can result in inaccurate
+answers and hallucinations.
+
+Retrieval quality can be improved through
+appropriate chunking, metadata filtering,
+hybrid search and reranking.

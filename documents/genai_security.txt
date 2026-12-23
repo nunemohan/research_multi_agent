@@ -1,0 +1,17 @@
+Enterprise GenAI Security
+
+Enterprise Generative AI systems face several
+security risks including prompt injection,
+sensitive data leakage, unauthorized access,
+insecure APIs and malicious input.
+
+Organizations should implement role-based access
+control, input validation, output validation,
+data encryption and audit logging.
+
+Prompt injection occurs when malicious instructions
+attempt to manipulate an AI model into ignoring
+its original instructions.
+
+Sensitive business information must be protected
+through access control and data governance.

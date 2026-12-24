@@ -1,20 +1,17 @@
+
 from typing import TypedDict, List, Dict, Any
 
 
 class ResearchState(TypedDict):
 
-    # User input
     question: str
 
-    # Retrieved RAG documents
-    documents: List[Any]
+    documents: List[Dict[str, Any]]
 
-    # Agent outputs
-    research_findings: str
+    research_findings: Dict[str, Any]
 
     specialist_insights: str
 
     evidence_review: str
 
-    # Final response
     final_answer: str
